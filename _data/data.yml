@@ -151,6 +151,8 @@ projects:
 
     - title: "Teaching Assistant"
       items:
+        - text: "ISW3006: Artificial Intelligence Seminar"
+          time: "Fall 2026"
         - text: "SWE3004: Operating Systems"
           time: "Fall 2022 – Spring 2026"
         - text: "GELT001: Sungkyun Freshman Seminar"
